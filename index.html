@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>    <title>Salani Student Registeration Form</title>
+
+    <style>
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f3e8ff;
+        }
+
+        .container{
+            width: 450px;
+            margin: 30px auto;
+            background: #fff;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+            border: 2px solid #5b2c83;
+        }
+
+        h2{
+            text-align: center;
+            color: #5b2c83;
+            margin-bottom: 20px;
+        }
+
+        label{
+            font-weight: bold;
+            color: #5b2c83;
+            margin-bottom: 5px;
+            margin-top: 12px;
+            display: block;
+        }
+
+        input,
+        select,
+        textarea{
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #8e44ad;
+            border-radius: 5px;
+            margin-bottom: 10px;
+        }
+
+        .gender{
+            margin: 10px 0;
+        }
+
+        .gender input{
+            width: auto;
+        }
+
+        button{
+            width: 100px;
+            padding: 12px;
+            background: #5b2c83;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover{
+            background: #8e44ad;
+        }
+
+    </style>
+    
+</head>
+<body>
+    <div class="container">
+
+        <h2>Student Registeration Form</h2>
+
+        <form>
+
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter Your Name">
+
+            <label>Father Name</label>
+            <input type="text" placeholder="Enter Father Name">
+
+            <label>Email</label>
+            <input type="email" placeholder="Enter Email">
+
+            <label>Phone Number</label>
+            <input type="tel" placeholder="03XXXXXXXXXXXX">
+
+            <label>CNIC / B-Form</label>
+            <input type="text" placeholder="Enter CNIC or B-Form">
+
+            <label>Gender</label><br>
+            <input type="radio" name="Gender"> Male
+            <input type="radio" name="Gender"> Female
+            <br><br>
+
+            <label>Course</label>
+            <select>
+                <option>Web & App Development</option>
+                <option>Graphic Designing</option>
+                <option>AI & Data Science</option>
+                <option>Python Programming</option>
+            </select>
+
+            <label>Address</label>
+            <textarea rows="4" placeholder="Enter Address"></textarea>
+
+            <button type="submit">Register</button>
+
+        </form>
+
+    </div>
+</body>
+</html>
+
+</head>
+<body>
+    
+</body>
+</html>
